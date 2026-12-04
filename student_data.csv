@@ -1,0 +1,9 @@
+Student_ID,Gender,Age,Study_Hours,Attendance,Parental_Education,Test_Score
+101,Male,16,2.5,80,Graduate,72
+102,Female,17,3.0,95,Postgraduate,85
+103,Female,17,1.5,75,Graduate,68
+104,Male,18,4.0,90,Graduate,90
+105,Female,16,2.0,85,Undergraduate,75
+106,Male,17,3.5,92,Graduate,88
+107,Male,18,3.0,88,Postgraduate,82
+108,Female,16,2.8,83,Graduate,79

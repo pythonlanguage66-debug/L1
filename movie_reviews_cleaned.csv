@@ -1,0 +1,19 @@
+Review,Sentiment,Cleaned_Review
+"I love this movie, it was fantastic!",Positive,love movi fantast
+Amazing storyline and brilliant acting!,Positive,amaz storylin brilliant act
+A wonderful film with a heartwarming story.,Positive,wonder film heartwarm stori
+Excellent direction and superb performances.,Positive,excel direct superb perform
+Absolutely loved the music and the visuals.,Positive,absolut love music visual
+One of the best movies I have ever seen.,Positive,one best movi ever seen
+The film was terrible and boring.,Negative,film terribl bore
+Worst movie I have ever seen.,Negative,worst movi ever seen
+Poor acting and a very weak storyline.,Negative,poor act weak storylin
+"I hated the ending, it was a waste of time.",Negative,hate end wast time
+"Dull, predictable and way too long.",Negative,dull predict way long
+Awful script and terrible direction.,Negative,aw script terribl direct
+"It was okay, not the best but not bad.",Neutral,okay not best not bad
+An average movie with a few good scenes.,Neutral,averag movi good scene
+"The film was fine, nothing special.",Neutral,film fine noth special
+Some parts were good and some were boring.,Neutral,part good bore
+A decent one-time watch.,Neutral,decent watch
+"Neither great nor terrible, just average.",Neutral,neither great nor terribl averag
