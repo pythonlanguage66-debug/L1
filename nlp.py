@@ -15,21 +15,7 @@ reviews = [
     "I love this movie, it was fantastic!",
     "Amazing storyline and brilliant acting!",
     "A wonderful film with a heartwarming story.",
-    "Excellent direction and superb performances.",
-    "Absolutely loved the music and the visuals.",
-    "One of the best movies I have ever seen.",
-    "The film was terrible and boring.",
-    "Worst movie I have ever seen.",
-    "Poor acting and a very weak storyline.",
-    "I hated the ending, it was a waste of time.",
-    "Dull, predictable and way too long.",
-    "Awful script and terrible direction.",
-    "It was okay, not the best but not bad.",
-    "An average movie with a few good scenes.",
-    "The film was fine, nothing special.",
-    "Some parts were good and some were boring.",
-    "A decent one-time watch.",
-    "Neither great nor terrible, just average."
+    
 ]
 
 sentiments = ["Positive"]*6 + ["Negative"]*6 + ["Neutral"]*6
